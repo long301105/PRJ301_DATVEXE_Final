@@ -1,0 +1,67 @@
+<%--
+    Document   : login
+    Created on : May 31, 2025, 7:53:07 PM
+    Author     : Tung Tung
+--%>
+
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Đăng ký | Tùng Long Bus Lines</title>
+        <link rel="stylesheet" href="assets/css/styleRegister.css"/>
+    </head>
+    <body>
+        <header style="background-color: #01011B">
+            <div class="logo">
+                <a href="Home.jsp" title="Tùng Long Bus Lines" >
+                    <img src="assets/images/tunglong_logo.png" width="220px" height="70px"/>
+                </a>
+            </div>
+            <nav class="nav-container">
+                <ul class="nav-items">
+                    <li>
+                        <a href="Home.jsp">Trang chủ</a>
+                    </li>
+                    <li>
+                        <a href="Trip.jsp">Đặt vé</a>
+                    </li>
+                    <li>
+                        <a href="TicketDetail.jsp">Tra cứu vé</a>
+                    </li>
+                    <li>
+                        <a href="Contact.jsp">Liên hệ</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div class="login-pannel" id="loginPanel">
+                <div class="login-pannel-left">
+
+                </div>
+
+                <div class="login-pannel-right">
+                    <form action="MainController" method="post" class="login-form">
+                        <input type="hidden" name="action" value="login">
+                        <h2>Đăng ký tài khoản mới</h2>
+                        <div class="user-input">
+                            <input type="text" name="uPN" placeholder="Nhập số điện thoại" pattern="[0-9]*" inputmode="numeric" required>
+                        </div>
+                        <div class="form-button">
+                            <a class="btn1" href="#">Tiếp tục</a>
+                            <span class="divider-line">______________________</span>
+                            <span>Hoặc đã có tài khoản rồi ?</span>
+                            <a class="btn2" href="login.jsp">Quay lại đăng nhập</a>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </main>
+
+    </body>
+</html>
